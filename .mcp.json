@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "oprelay": {
+      "url": "https://app.oprelay.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer <opr_ef6d67ff11c15c7694daa69fa3dff3729ad6db4892a92965>"
+      }
+    }
+  }
+}
